@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Кэш pytest
+.pytest_cache/
+
+# Отчёты Allure — не коммитим, генерируются заново
+allure-results/
+allure-report/
+
+# IDE
+.idea/
+.vscode/
+
+# Переменные окружения (если появятся секреты/токены)
+.env
